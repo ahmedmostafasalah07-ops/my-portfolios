@@ -2,6 +2,8 @@
 
 Unified professional portfolio and print-ready CV for Ahmed Mostafa, Computer Science undergraduate at AASTMT and independent full-stack & cross-platform developer in Cairo, Egypt.
 
+**[Open portfolio](https://ahmed-mostafa-portfolio-sooty.vercel.app)** · **[Printable CV](https://ahmed-mostafa-portfolio-sooty.vercel.app/cv.html)**
+
 ## What’s inside
 - Responsive portfolio with four featured projects, skills, education and contact information.
 - Standalone printable CV (`cv.html`); use **Print / Save as PDF**.
